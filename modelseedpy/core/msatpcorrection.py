@@ -313,7 +313,7 @@ class MSATPCorrection:
                 logger.debug("model.medium %s", self.model.medium)
                 solution = self.model.optimize()
                 logger.debug(
-                    "evaluate media %s - %f (%s)",
+                    "evaluate media %s - %s (%s)",
                     media.id,
                     solution.objective_value,
                     solution.status,
